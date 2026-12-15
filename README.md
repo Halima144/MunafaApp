@@ -12,6 +12,9 @@
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
+<br/>
+
+
 </div>
 
 ---
@@ -22,7 +25,14 @@ Munafa POS Mobile is the mobile extension of **Munafa POS**, a desktop Point of 
 
 Cashiers use the desktop POS at the counter. This app gives the **owner or admin** a live view of the same business data on their phone: sales, orders, menu, customers, staff, shifts, purchases and suppliers. Both clients share a single backend, so there is one source of truth and no data duplication.
 
-**Backend and desktop POS:** [Munafa POS repository](https://github.com/Halima144/munafa-pos)
+<p>
+  <a href="https://github.com/Halima144/munafa-pos">
+    <img src="https://img.shields.io/badge/Backend_and_POS-munafa--pos-ea580c?style=for-the-badge&logo=github&logoColor=white" alt="Munafa POS backend repository" />
+  </a>
+  <a href="https://github.com/Halima144/Demo-POS">
+    <img src="https://img.shields.io/badge/Desktop_POS_Demo-Demo--POS-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="Demo POS repository" />
+  </a>
+</p>
 
 ---
 
@@ -70,7 +80,7 @@ Cashiers use the desktop POS at the counter. This app gives the **owner or admin
 |---|---|
 | Authentication | Admin login, token storage, session restore, auto logout |
 | Dashboard | Sales summary and key business stats |
-| Reports | Sales reports filtered by custom date range |
+| Reports | Sales reports filtered by custom date range, with daily sales chart and key stats |
 | Orders | Order list and detailed order view |
 | Menu | Menu items management |
 | Customers | Customer records |
@@ -136,13 +146,6 @@ MunafaApp/
 
 ## Getting Started
 
-### Prerequisites
-
-- Node.js 18 or newer
-- Expo Go on your phone, or an Android emulator
-- Munafa POS backend running on your PC (default port `5000`), see the [backend repository](https://github.com/Halima144/munafa-pos)
-- Phone and PC on the same WiFi network
-
 ### Installation
 
 ```bash
@@ -185,7 +188,17 @@ Other modules use standard REST `GET`, `POST`, `PUT` and `DELETE` endpoints.
 
 ## Roadmap
 
+**Near term**
 - [ ] Push notifications for new orders
+- [ ] Real-time live order updates (WebSockets) on the home dashboard
+- [ ] Unit tests for the API client
+
+**Platform**
 - [ ] Offline caching
 - [ ] iOS build and testing
-- [ ] Unit tests for the API client
+- [ ] Secure remote access outside the shop WiFi (cloud-hosted backend)
+
+**Online ordering and AI**
+- [ ] Web live orders, shown in the app as they arrive
+- [ ] AI-powered WhatsApp bot for taking and tracking customer orders
+- [ ] AI business assistant, for example asking "today's best selling item?" in plain language
