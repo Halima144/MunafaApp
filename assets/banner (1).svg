@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Munafa POS Mobile banner" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <clipPath id="screenClip"><rect x="846" y="48" width="168" height="324" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Background -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <circle cx="1000" cy="60" r="230" fill="#f97316" opacity="0.07">
+    <animate attributeName="r" values="230;260;230" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="400" r="200" fill="#38bdf8" opacity="0.06">
+    <animate attributeName="r" values="200;225;200" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Left: text -->
+  <text x="70" y="120" font-size="14" font-weight="600" fill="#fb923c" letter-spacing="3">MOBILE COMPANION FOR MUNAFA POS</text>
+  <text x="70" y="180" font-size="56" font-weight="800" fill="#ffffff">Munafa POS Mobile</text>
+  <rect x="70" y="198" width="120" height="5" rx="2.5" fill="url(#accent)">
+    <animate attributeName="width" values="40;180;40" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="70" y="244" font-size="22" fill="#cbd5e1">Run your restaurant from your pocket.</text>
+
+  <!-- Rotating benefit lines -->
+  <g font-size="20" fill="#f8fafc" font-weight="600">
+    <text x="70" y="292" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="9s" repeatCount="indefinite"/>
+      Live sales reports, anywhere
+    </text>
+    <text x="70" y="292" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.39;0.63;0.69;1" dur="9s" repeatCount="indefinite"/>
+      Orders, menu and customers at a glance
+    </text>
+    <text x="70" y="292" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.96;1" dur="9s" repeatCount="indefinite"/>
+      Staff, shifts and purchases in one app
+    </text>
+  </g>
+
+  <!-- Tech chips -->
+  <g font-size="14" font-weight="600" fill="#e2e8f0">
+    <rect x="70" y="336" width="122" height="34" rx="17" fill="#ffffff" opacity="0.08"/>
+    <text x="92" y="358">React Native</text>
+    <rect x="204" y="336" width="74" height="34" rx="17" fill="#ffffff" opacity="0.08"/>
+    <text x="224" y="358">Expo</text>
+    <rect x="290" y="336" width="94" height="34" rx="17" fill="#ffffff" opacity="0.08"/>
+    <text x="310" y="358">Node.js</text>
+    <rect x="396" y="336" width="94" height="34" rx="17" fill="#ffffff" opacity="0.08"/>
+    <text x="414" y="358">Express</text>
+  </g>
+
+  <!-- Floating card left of phone -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-10;0,0" dur="3.5s" repeatCount="indefinite"/>
+    <rect x="660" y="120" width="150" height="58" rx="14" fill="#0b1220" stroke="#334155"/>
+    <text x="676" y="144" font-size="12" fill="#94a3b8">Today's sales</text>
+    <text x="676" y="166" font-size="20" font-weight="700" fill="#4ade80">+18%</text>
+  </g>
+
+  <!-- Floating card right of phone -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,10;0,0" dur="4s" repeatCount="indefinite"/>
+    <rect x="1046" y="200" width="130" height="58" rx="14" fill="#0b1220" stroke="#334155"/>
+    <circle cx="1066" cy="229" r="6" fill="#4ade80">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1080" y="225" font-size="12" fill="#94a3b8">Backend</text>
+    <text x="1080" y="244" font-size="14" font-weight="700" fill="#f8fafc">Synced</text>
+  </g>
+
+  <!-- Phone -->
+  <rect x="830" y="30" width="200" height="360" rx="32" fill="url(#phone)" stroke="#475569" stroke-width="2"/>
+  <rect x="846" y="48" width="168" height="324" rx="22" fill="#0b1220"/>
+  <rect x="905" y="38" width="50" height="6" rx="3" fill="#0b1220"/>
+
+  <g clip-path="url(#screenClip)">
+    <!-- App header -->
+    <rect x="846" y="48" width="168" height="44" fill="#f97316"/>
+    <text x="860" y="76" font-size="15" font-weight="700" fill="#ffffff">Munafa Dashboard</text>
+
+    <!-- Sales amount -->
+    <text x="860" y="118" font-size="11" fill="#94a3b8">Total sales</text>
+    <text x="860" y="142" font-size="24" font-weight="800" fill="#f8fafc">
+      Rs 48,250
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="8s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Bar chart -->
+    <line x1="860" y1="250" x2="1000" y2="250" stroke="#334155"/>
+    <g fill="#fb923c">
+      <rect x="862" width="16" y="250" height="0" rx="3">
+        <animate attributeName="height" values="0;40;40;0" keyTimes="0;0.2;0.9;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="250;210;210;250" keyTimes="0;0.2;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="884" width="16" y="250" height="0" rx="3">
+        <animate attributeName="height" values="0;70;70;0" keyTimes="0;0.25;0.9;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="250;180;180;250" keyTimes="0;0.25;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="906" width="16" y="250" height="0" rx="3">
+        <animate attributeName="height" values="0;55;55;0" keyTimes="0;0.3;0.9;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="250;195;195;250" keyTimes="0;0.3;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="928" width="16" y="250" height="0" rx="3">
+        <animate attributeName="height" values="0;95;95;0" keyTimes="0;0.35;0.9;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="250;155;155;250" keyTimes="0;0.35;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="950" width="16" y="250" height="0" rx="3">
+        <animate attributeName="height" values="0;80;80;0" keyTimes="0;0.4;0.9;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="250;170;170;250" keyTimes="0;0.4;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="972" width="16" y="250" height="0" rx="3" fill="#4ade80">
+        <animate attributeName="height" values="0;110;110;0" keyTimes="0;0.45;0.9;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="250;140;140;250" keyTimes="0;0.45;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Stat cards -->
+    <rect x="858" y="268" width="72" height="40" rx="9" fill="#1e293b"/>
+    <text x="866" y="284" font-size="10" fill="#94a3b8">Orders</text>
+    <text x="866" y="301" font-size="15" font-weight="700" fill="#f8fafc">128</text>
+    <rect x="938" y="268" width="68" height="40" rx="9" fill="#1e293b"/>
+    <text x="946" y="284" font-size="10" fill="#94a3b8">Customers</text>
+    <text x="946" y="301" font-size="15" font-weight="700" fill="#f8fafc">64</text>
+
+    <!-- Bottom nav -->
+    <rect x="846" y="334" width="168" height="38" fill="#111a2e"/>
+    <circle cx="880" cy="353" r="5" fill="#f97316"/>
+    <circle cx="920" cy="353" r="5" fill="#475569"/>
+    <circle cx="960" cy="353" r="5" fill="#475569"/>
+    <circle cx="1000" cy="353" r="5" fill="#475569"/>
+
+    <!-- Notification toast sliding in -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.24;0.30;0.60;0.66;1" dur="8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,-60;0,-60;0,0;0,0;0,-60;0,-60" keyTimes="0;0.24;0.30;0.60;0.66;1" dur="8s" repeatCount="indefinite"/>
+      <rect x="854" y="98" width="152" height="46" rx="12" fill="#ffffff"/>
+      <circle cx="872" cy="121" r="8" fill="#22c55e"/>
+      <path d="M868 121 l3 3 l6 -6" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="888" y="116" font-size="11" font-weight="700" fill="#0f172a">New order #1042</text>
+      <text x="888" y="132" font-size="10" fill="#475569">Rs 2,450 - Paid</text>
+    </g>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNzYxYTNjMy04ZTAyLTRjNDItYjhmNi00NjZkOWZiMDJhYzEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOo6eY7QUzsCe2NMsTo1Z1UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNzRjMWZmMi0xNThiLTQ0M2UtOGZmYy0xZDRmM2IxYTY3YTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo16r1bbYd5przf5eapkeKaAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggoAWYDoHSJJw086nRPIb3ELn4PZeG8snPSXnOQF2B0g+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHSG1dOI3H4nDoQcN3JbPsoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAwc9B2d1fEg25/U5RUcd7xwl2AWLvuOGa/ffUvCe4uKZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSH6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA3NjFhM2MzLThlMDItNGM0Mi1iOGY2LTQ2NmQ5ZmIwMmFjMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE0Y2FkNTZhLTgxMDYtNGYyMC05ZjQzLTcyNjNkOWVlM2M3OHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCgBZgOgdIknDTzqdE8hvcQufg9l4byyc9Jec5AXYHSD6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsigqFeL66K8pgHRRtzGDMw/CQ1gwd0po/xF+NmU8+LuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWY1ombdGSrNXX7fr2mZhQmteTSelQOzqiolee+x1WM10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQC7QByZc7J0FWhzDy0bZPzfy40ZQwgwa0G0usciMdDyESnAPA+3vljVsv4o1XQSOkpXGGr5yjEedw0DDk4Voo9g=</c2pa:manifest></metadata></svg>
