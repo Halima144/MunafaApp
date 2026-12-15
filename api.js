@@ -1,6 +1,7 @@
 import * as SecureStore from 'expo-secure-store';
 
-const API_URL = 'http://192.168.0.103:5000/api';
+const API_URL =
+  process.env.EXPO_PUBLIC_API_URL || 'http://192.168.0.103:5000/api';
 const TOKEN_KEY = 'pos_auth_token';
 
 let authToken = null;
