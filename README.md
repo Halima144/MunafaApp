@@ -40,13 +40,25 @@ Cashiers use the desktop POS at the counter. This app gives the **owner or admin
 
 <div align="center">
 
-| Login | Home | Reports |
+| Login | Home | Business |
 |:---:|:---:|:---:|
-| <img src="screenshots/login.png" width="220" /> | <img src="screenshots/home.png" width="220" /> | <img src="screenshots/reports.png" width="220" /> |
+| <img src="screenshots/login.jpeg" width="220" /> | <img src="screenshots/home.jpeg" width="220" /> | <img src="screenshots/business.jpeg" width="220" /> |
 
-| Menu | Customers | Staff |
+| Reports | Menu | Customers |
 |:---:|:---:|:---:|
-| <img src="screenshots/menu.png" width="220" /> | <img src="screenshots/customers.png" width="220" /> | <img src="screenshots/staff.png" width="220" /> |
+| <img src="screenshots/report.jpeg" width="220" /> | <img src="screenshots/menu.jpeg" width="220" /> | <img src="screenshots/customer.jpeg" width="220" /> |
+
+| Staff | Shifts | Suppliers |
+|:---:|:---:|:---:|
+| <img src="screenshots/staff.jpeg" width="220" /> | <img src="screenshots/shift.jpeg" width="220" /> | <img src="screenshots/suppliers.jpeg" width="220" /> |
+
+| Purchases | Payments | More |
+|:---:|:---:|:---:|
+| <img src="screenshots/purchases.jpeg" width="220" /> | <img src="screenshots/payment.jpeg" width="220" /> | <img src="screenshots/more.jpeg" width="220" /> |
+
+| Business Profile | Receipt Settings | Receipt Settings (2) |
+|:---:|:---:|:---:|
+| <img src="screenshots/businessprofile.jpeg" width="220" /> | <img src="screenshots/receiptsetting.jpeg" width="220" /> | <img src="screenshots/receiptsetting2.jpeg" width="220" /> |
 
 </div>
 
@@ -65,6 +77,7 @@ Cashiers use the desktop POS at the counter. This app gives the **owner or admin
 | Staff and Shifts | Staff management and shift tracking |
 | Purchases and Suppliers | Purchase records and supplier details |
 | Payments | Payments overview |
+| Settings | Business profile and receipt settings |
 
 ---
 
@@ -176,6 +189,3 @@ Other modules use standard REST `GET`, `POST`, `PUT` and `DELETE` endpoints.
 - [ ] Offline caching
 - [ ] iOS build and testing
 - [ ] Unit tests for the API client
-
----
-
